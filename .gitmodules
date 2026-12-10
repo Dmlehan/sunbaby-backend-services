@@ -1,0 +1,12 @@
+[submodule "sunbaby-student-service"]
+	path = sunbaby-student-service
+	url = https://github.com/Dmlehan/sunbaby-student-service.git
+	branch = main
+[submodule "sunbaby-payment-service"]
+	path = sunbaby-payment-service
+	url = https://github.com/Dmlehan/sunbaby-payment-service.git
+	branch = main
+[submodule "sunbaby-exam-service"]
+	path = sunbaby-exam-service
+	url = https://github.com/Dmlehan/sunbaby-exam-service.git
+	branch = main
